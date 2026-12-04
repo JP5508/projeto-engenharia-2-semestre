@@ -30,10 +30,17 @@ Um robô/veículo autônomo montado nas seguintes especificações:
 - Chassi em MDF.
 
 ### 💻 SOFTWARE
-Código criado em **C++** para o **ESP32**, com as seguintes funcionalidades:
+Código feito em **C++** para o **ESP32**, com as seguintes funcionalidades:
 - Mover para frente e para os lado;
 - Controle da velocidade dos motores;
 - Detecção de obstáculos pelos sensores infravermelhos;
 - Detecção de obstáculos pelo sensor ultrassônico;
-- Lógica de decisão para desvio de obstáculos.
-- Código Final funcionando: MKII (sem uso de IA)
+- Lógica de decisão para desvio de obstáculos;
+- Código Final funcionando: [MK2](codes/MK2/MK2.cpp);
+- Ainda aperfeiçoando com o código: [MK2-alt](codes/MK2/MK2-alt.cpp);
+- Sem uso de IA para a programação final.
+
+### 📒 DOCUMENTOS:
+- [CADERNO DE PROJETO](docs/Caderno%de%Projeto%MK2.pdf)
+- [BANNER](docs/Banner_A3_MK2_XIV_Semana_das_Engenharias.pdf)
+- [SLIDES](docs/SR_Robô%Desviador%de%Obstáculos.pdf)

@@ -1,6 +1,8 @@
-// =====================
-//  MKII - CÓDIGO FINAL
-// =====================
+// ==============================
+//  MK2 ALT - CÓDIGO ALTERNATIVO
+// ==============================
+// para usar no Arduino IDE, remova a linha include abaixo e altere a extenção do arquivo para .ino
+// o código alternativo tem como objetivo melhorar o código mk2 que nos garantiu a maior nota dentre todos os grupos.
 
 #include <Arduino.h>
 
@@ -37,7 +39,7 @@ bool start = false; // inicialização
 
 long duration;
 float distance;
-int pwm_adj = 250;
+int pwm_adj = 253;
 
 // bool desvio_e = true;
 int lado_desvio = 0; // 2 esquerda, 1 direita.
@@ -223,23 +225,6 @@ float lerDistancia()
 // FUNÇÃO DESVIO
 // ====================
 
-/*
-void decisaoDesvio()
-{
-  if (desvio_e == true)
-  {
-    frenteE(100);
-    delay(200);
-    desvio_e = false;
-  }
-  else
-  {
-    frenteD(100);
-    delay(200);
-    desvio_e = true;
-  }
-}*/
-
 void decisaoDesvio()
 {
   if (lado_desvio < 2)
@@ -300,7 +285,7 @@ void loop()
 
   if (distance < 10) // OBSTÁCULO MUITO PERTO
   {
-    while (distance < 20) // pegar distância do obstáculo
+    while (distance < 18) // pegar distância do obstáculo
     {
       tras(100);
       delay(500);
@@ -308,54 +293,21 @@ void loop()
     }
     decisaoDesvio(); // decidir lado do desvio
   }
-
-  else if (distance < 30) // SE APROXIMANDO DE ALGUM OBSTÁCULO
-  {
-    if (IR_E == LOW && IR_D == HIGH) // obstaculo à esquerda
-    {
-      trasE(80);
-      delay(200);
-      frenteD(80);
-      delay(200);
-    }
-    else if (IR_E == HIGH && IR_D == LOW) // obstaculo à direita
-    {
-      trasD(80);
-      delay(200);
-      frenteE(80);
-      delay(200);
-    }
-    else if (IR_E == LOW && IR_D == LOW) // obstaculos em ambos os lados
-    {
-      while (IR_E == LOW && IR_D == LOW) // pegar distância dos obstáculos
-      {
-        tras(100);
-        delay(500);
-        IR_E = digitalRead(SENSOR_E);
-        IR_D = digitalRead(SENSOR_D);
-      }
-    }
-    else // continuar em frente
-    {
-      frente(100);
-    }
-  }
-
   else // CAMINHO FRONTAL "LIVRE"
   {
     if (IR_E == LOW && IR_D == HIGH) // obstaculo à esquerda
     {
       trasE(80);
-      delay(200);
+      delay(100);
       frenteD(80);
-      delay(200);
+      delay(100);
     }
     else if (IR_E == HIGH && IR_D == LOW) // obstaculo à direita
     {
       trasD(80);
-      delay(200);
+      delay(100);
       frenteE(80);
-      delay(200);
+      delay(100);
     }
     else if (IR_E == LOW && IR_D == LOW) // obstaculos em ambos os lados
     {
