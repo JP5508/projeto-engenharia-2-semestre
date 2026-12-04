@@ -1,6 +1,7 @@
 # projeto engenharia da computação 2º semestre
 
 Este repositório contém a documentação e códigos do **projeto robô desviador de obstáculos** desenvolvido pelo grupo **MK2** no 2° semestre de engenharia da computação no senac.
+(GRUPO COM A MAIOR NOTA DE AVALIAÇÃO 90,00/100. O grupo mais próximo disso está a 86,80/100)
 
 ----
 

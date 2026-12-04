@@ -2,6 +2,7 @@
 //  MK2 - CÓDIGO FINAL
 // =====================
 // para usar no Arduino IDE, remova a linha include abaixo e altere a extenção do arquivo para .ino
+// este é o código mk2 que nos garantiu a maior nota dentre todos os grupos, mas ainda pode e será melhorado no código mk2-alt
 
 #include <Arduino.h>
 
