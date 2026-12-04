@@ -44,3 +44,4 @@ Código feito em **C++** para o **ESP32**, com as seguintes funcionalidades:
 - [CADERNO DE PROJETO](docs/Caderno%de%Projeto%MK2.pdf)
 - [BANNER](docs/Banner_A3_MK2_XIV_Semana_das_Engenharias.pdf)
 - [SLIDES](docs/SR_Robô%Desviador%de%Obstáculos.pdf)
+- [VÍDEO](https://youtu.be/8u7obkeYu6g)
